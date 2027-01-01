@@ -44,8 +44,9 @@
 ## 应用内检查更新
 
 手机端主页底部有「**检查更新**」，打开应用时也会每天自动查一次（发现了才弹窗）。
-它读取本仓库根目录的 [`update.json`](update.json)（国内走 jsDelivr 镜像，失败再走 GitHub raw），
-有新版本就弹窗，点「下载更新」由系统下载器下载 APK，下载完成后点通知安装。
+它读取本仓库 Release 里的 `update.json`（首选 `releases/latest/download/update.json`，失败再依次回退
+jsDelivr 镜像与 GitHub raw），有新版本就弹窗，点「下载更新」由系统下载器下载 APK，下载完成后点通知安装。
+仓库根目录的 [`update.json`](update.json) 是同一份内容的镜像备份。
 
 主页底部还有「**下载手表端**」，按机型列出各 RPK 的下载链接，点一下用浏览器下载。
 
