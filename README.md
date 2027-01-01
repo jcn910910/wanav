@@ -24,8 +24,8 @@
 | 小米手环 11 | [wanav-band11.rpk](https://github.com/jcn910910/wanav/releases/latest/download/wanav-band11.rpk) | 192 竖条屏 |
 
 也可以下载按机型打好的压缩包（对应 RPK + 最新手机端 APK）：
-`MiNavigateRing-S5-1.7.2.zip`、`MiNavigateRing-S4-1.7.2.zip`、`MiNavigateRing-手环Pro-1.7.2.zip`、
-`MiNavigateRing-RedmiWatch5-6-1.7.2.zip`、`MiNavigateRing-RedmiWatch4-1.7.2.zip`、`MiNavigateRing-手环11-1.0.4.zip`。
+`MiNavigateRing-S5-1.7.3.zip`、`MiNavigateRing-S4-1.7.3.zip`、`MiNavigateRing-手环Pro-1.7.3.zip`、
+`MiNavigateRing-RedmiWatch5-6-1.7.3.zip`、`MiNavigateRing-RedmiWatch4-1.7.3.zip`、`MiNavigateRing-手环11-1.0.5.zip`。
 文件与版本的完整对照见 [机型对照.md](机型对照.md)。
 
 ## 怎么用
@@ -58,7 +58,8 @@
 - **手表页面**：顶部时间、蓝 / 绿两套主题（点屏幕中心切换）、大箭头与图标重绘。
 - **提醒**：纯震动 / 震动+通知两种；震动节奏（1–3 次、长 / 短）可调，立即下发到手表。
 - **手表常亮**：应用运行期间临时常亮，退出自动恢复系统息屏设置；可在手机端开关（默认开）。
-- **时间大小**：顶部时间可调「小 / 中 / 大」，手机端改完手表立刻同步（默认中）。
+- **时间大小**：顶部时间大小可用滑条调（默认 44，最大 68），手机端改完手表立刻同步。
+- **拉起手表端**：主页按钮可随时请求手表打开导航页（不依赖自动拉起策略）。
 - **连接**：自动拉起手表页；主页显示手表真实回执（已确认 / 等待回执）；失联计时；未发现手表时给出排查指引。
 - **上手指引**：主页「使用说明」、主页「请求设备管理权限」按钮、连接诊断与测试页。
 - **检查更新**：应用内检查新版本并下载；应用内按机型下载手表端 RPK。
