@@ -1,12 +1,13 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 28,
-  "versionName": "0.4.5",
+  "versionCode": 29,
+  "versionName": "0.4.6",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "d5e82f55e8a6447edb86bd6216616e0bd3019625a5296225f0bf879366e1c619",
+  "sha256": "190a7a77d48c1b144679a0d82d93bb007c8089b388aa36697320663e796128dc",
   "sizeBytes": 12101719,
   "notes": [
-    "新增「时间大小」调节：小/中/大（手机端设置里改，手表立刻同步）",
-    "手机端 0.4.5，手表端需更新到 1.7.2（手环 11 为 1.0.4）"
+    "时间大小改为滑条：可调到更大（36–68）",
+    "主页新增「拉起手表端」按钮",
+    "手表端需更新到 1.7.3（手环 11 为 1.0.5）"
   ]
 }
