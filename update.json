@@ -3,8 +3,8 @@
   "versionCode": 27,
   "versionName": "0.4.4",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "6c4aa160b531c6054f8f85a52f0cb26c19730a6b5708cb1a5319f95af85021a2",
-  "sizeBytes": 12101715,
+  "sha256": "5ce9bad1ea58aa0ae4eacfee88ad3529bea458595fe9b94cdf0bd5838328e316",
+  "sizeBytes": 12114606,
   "notes": [
     "新增检查更新与下载新版本",
     "新增「下载手表端」：按机型下载 RPK",
