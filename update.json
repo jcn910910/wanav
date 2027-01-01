@@ -1,13 +1,13 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 30,
-  "versionName": "0.4.7",
+  "versionCode": 31,
+  "versionName": "0.4.8",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "be8fdce54713b3e413f4b0dd969b876e508b564f30978dabd028fcdac2c2a6e4",
-  "sizeBytes": 12118099,
+  "sha256": "e1c2609373de07d2b536b6b75afc85a8e1327e3f5d9070c98d498462e8d5fd0f",
+  "sizeBytes": 12118103,
   "notes": [
-    "修复不挂梯子时误报「已是最新版本」的问题",
-    "检查更新与 APK 下载均支持国内直连，无需梯子"
+    "主界面布局重构，参考液态玻璃风格美化卡片与按钮",
+    "手表/手环 RPK 版本不变，无需更换"
   ],
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
