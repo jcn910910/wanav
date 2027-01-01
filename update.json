@@ -1,13 +1,16 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 29,
-  "versionName": "0.4.6",
+  "versionCode": 30,
+  "versionName": "0.4.7",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "190a7a77d48c1b144679a0d82d93bb007c8089b388aa36697320663e796128dc",
-  "sizeBytes": 12101719,
+  "sha256": "be8fdce54713b3e413f4b0dd969b876e508b564f30978dabd028fcdac2c2a6e4",
+  "sizeBytes": 12118099,
   "notes": [
-    "时间大小改为滑条：可调到更大（36–68）",
-    "主页新增「拉起手表端」按钮",
-    "手表端需更新到 1.7.3（手环 11 为 1.0.5）"
+    "修复不挂梯子时误报「已是最新版本」的问题",
+    "检查更新与 APK 下载均支持国内直连，无需梯子"
+  ],
+  "apkMirrors": [
+    "https://gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
+    "https://ghproxy.net/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk"
   ]
 }
