@@ -1,19 +1,19 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 33,
-  "versionName": "0.5.0",
+  "versionCode": 34,
+  "versionName": "0.5.1",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "c1f1c3b09bb97e42094a77e4f066c7ec30a5e7ab5f4a32128e048e1b9c83c0e9",
+  "sha256": "62c51f3f88391b0200b97395d94f42fce4968392c5d1a51d69f285afa3c8cc48",
   "sizeBytes": 12118099,
   "notes": [
-    "自动拉起改为每次发起导航都拉起手表端，修复取消导航后重新导航不拉起的问题",
-    "手动拉起手表端后立即补发最新导航内容，并加快心跳与同步频率，无需再等几秒",
+    "下载前并发测速所有镜像，自动挑选实测最快的一路，不再固定走慢速代理",
+    "默认镜像顺序按国内实测吞吐重排，慢速代理降权兜底",
     "手表/手环 RPK 版本不变，只需更新手机端"
   ],
   "apkMirrors": [
-    "https://gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-    "https://ghproxy.net/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
     "https://cdn.gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-    "https://cdn.gh-proxy.org/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk"
+    "https://cdn.gh-proxy.org/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
+    "https://ghproxy.net/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
+    "https://gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk"
   ]
 }
