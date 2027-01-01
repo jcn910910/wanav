@@ -1,14 +1,14 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 35,
-  "versionName": "0.5.2",
+  "versionCode": 36,
+  "versionName": "0.5.3",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "369a32edc94d9ac8fcbffc35c57ebbd25b3814cc119bd6d603990840b0ee0637",
-  "sizeBytes": 12118099,
+  "sha256": "8ac8dfb03c0063c8b2c1331e6a34825f7a7202deb9145859be8625efd315dce7",
+  "sizeBytes": 12118095,
   "notes": [
-    "手表/手环时间最大档再放大约 30%（68→88），圆表按圆弧几何下移大字号并加大正文预留，避免显示不全",
-    "加固长时导航稳定性：tune 值不变时不再反复写闪存，通信频率适度回调（心跳 3s / 内容 5s / tune 重推 30s）",
-    "需同时更新手机端与手表/手环 RPK（建议直接装对应机型 zip）"
+    "手机端主界面显示版本号；「下载手表端」新增访问 GitHub 下载页按钮",
+    "手表/手环端刚打开与长按诊断页均显示版本号",
+    "修复此前机型 zip 里 APK 实为 0.4.6 旧包的问题，本次 zip 内为最新 0.5.3 APK + 最新 RPK"
   ],
   "apkMirrors": [
     "https://cdn.gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
