@@ -1,16 +1,18 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 31,
-  "versionName": "0.4.8",
+  "versionCode": 32,
+  "versionName": "0.4.9",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "e1c2609373de07d2b536b6b75afc85a8e1327e3f5d9070c98d498462e8d5fd0f",
-  "sizeBytes": 12118103,
+  "sha256": "c7f1dd936105fd9e75be07a5a13f2b49446590dbb1432e4e79be9b33f194288e",
+  "sizeBytes": 12118099,
   "notes": [
-    "主界面布局重构，参考液态玻璃风格美化卡片与按钮",
-    "手表/手环 RPK 版本不变，无需更换"
+    "修复手表端每次重开后时间字号变默认的问题（本地持久化 + 手机端定期同步，需同时更新手表/手环 RPK）",
+    "检查更新改为并发探测多个国内直连地址，5 秒无结果提示可开启代理（魔法）；下载同样并发选路"
   ],
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-    "https://ghproxy.net/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk"
+    "https://ghproxy.net/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
+    "https://cdn.gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
+    "https://cdn.gh-proxy.org/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk"
   ]
 }
