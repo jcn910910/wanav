@@ -1,0 +1,13 @@
+{
+  "package": "com.minavigatering.wanav",
+  "versionCode": 26,
+  "versionName": "0.4.3",
+  "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
+  "sha256": "9a01a923d6f81a3bfee8f9d2f2ad8ba7ac586b1fa4f49ef30ddd3a6987eef465",
+  "sizeBytes": 12101715,
+  "notes": [
+    "新增检查更新与下载新版本",
+    "新增「下载手表端」：按机型下载 RPK",
+    "使用说明、请求设备管理权限按钮、手表常亮开关"
+  ]
+}
