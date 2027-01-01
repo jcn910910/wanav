@@ -1,9 +1,9 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 26,
-  "versionName": "0.4.3",
+  "versionCode": 27,
+  "versionName": "0.4.4",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "9a01a923d6f81a3bfee8f9d2f2ad8ba7ac586b1fa4f49ef30ddd3a6987eef465",
+  "sha256": "6c4aa160b531c6054f8f85a52f0cb26c19730a6b5708cb1a5319f95af85021a2",
   "sizeBytes": 12101715,
   "notes": [
     "新增检查更新与下载新版本",
