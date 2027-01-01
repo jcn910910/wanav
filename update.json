@@ -1,14 +1,14 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 34,
-  "versionName": "0.5.1",
+  "versionCode": 35,
+  "versionName": "0.5.2",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "62c51f3f88391b0200b97395d94f42fce4968392c5d1a51d69f285afa3c8cc48",
+  "sha256": "369a32edc94d9ac8fcbffc35c57ebbd25b3814cc119bd6d603990840b0ee0637",
   "sizeBytes": 12118099,
   "notes": [
-    "下载前并发测速所有镜像，自动挑选实测最快的一路，不再固定走慢速代理",
-    "默认镜像顺序按国内实测吞吐重排，慢速代理降权兜底",
-    "手表/手环 RPK 版本不变，只需更新手机端"
+    "手表/手环时间最大档再放大约 30%（68→88），圆表按圆弧几何下移大字号并加大正文预留，避免显示不全",
+    "加固长时导航稳定性：tune 值不变时不再反复写闪存，通信频率适度回调（心跳 3s / 内容 5s / tune 重推 30s）",
+    "需同时更新手机端与手表/手环 RPK（建议直接装对应机型 zip）"
   ],
   "apkMirrors": [
     "https://cdn.gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
