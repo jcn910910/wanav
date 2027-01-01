@@ -1,13 +1,12 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 27,
-  "versionName": "0.4.4",
+  "versionCode": 28,
+  "versionName": "0.4.5",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "5ce9bad1ea58aa0ae4eacfee88ad3529bea458595fe9b94cdf0bd5838328e316",
-  "sizeBytes": 12114606,
+  "sha256": "d5e82f55e8a6447edb86bd6216616e0bd3019625a5296225f0bf879366e1c619",
+  "sizeBytes": 12101719,
   "notes": [
-    "新增检查更新与下载新版本",
-    "新增「下载手表端」：按机型下载 RPK",
-    "使用说明、请求设备管理权限按钮、手表常亮开关"
+    "新增「时间大小」调节：小/中/大（手机端设置里改，手表立刻同步）",
+    "手机端 0.4.5，手表端需更新到 1.7.2（手环 11 为 1.0.4）"
   ]
 }
