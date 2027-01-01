@@ -1,13 +1,14 @@
 {
   "package": "com.minavigatering.wanav",
-  "versionCode": 32,
-  "versionName": "0.4.9",
+  "versionCode": 33,
+  "versionName": "0.5.0",
   "apkUrl": "https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
-  "sha256": "c7f1dd936105fd9e75be07a5a13f2b49446590dbb1432e4e79be9b33f194288e",
+  "sha256": "c1f1c3b09bb97e42094a77e4f066c7ec30a5e7ab5f4a32128e048e1b9c83c0e9",
   "sizeBytes": 12118099,
   "notes": [
-    "修复手表端每次重开后时间字号变默认的问题（本地持久化 + 手机端定期同步，需同时更新手表/手环 RPK）",
-    "检查更新改为并发探测多个国内直连地址，5 秒无结果提示可开启代理（魔法）；下载同样并发选路"
+    "自动拉起改为每次发起导航都拉起手表端，修复取消导航后重新导航不拉起的问题",
+    "手动拉起手表端后立即补发最新导航内容，并加快心跳与同步频率，无需再等几秒",
+    "手表/手环 RPK 版本不变，只需更新手机端"
   ],
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/jcn910910/wanav/releases/latest/download/wanav-phone.apk",
